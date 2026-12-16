@@ -30,9 +30,13 @@ async fn main() -> Result<()> {
         return Ok(());
     }
 
+    let url = args.url.as_deref().context(
+        "Database URL is required for this command. Pass --url <URL> or set DATABASE_URL",
+    )?;
+
     let pool = PgPoolOptions::new()
         .max_connections(2)
-        .connect(&args.url)
+        .connect(url)
         .await
         .context("Failed to connect to database")?;
 
