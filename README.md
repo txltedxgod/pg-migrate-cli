@@ -1,5 +1,7 @@
 # pg-migrate-cli
 
+[English](README.md) · [Українська](README.uk.md)
+
 > Fast, zero-dependency transactional database schema migration CLI for **PostgreSQL** and **SQLite** written in **Rust**.
 
 [![Rust](https://img.shields.io/badge/Rust-2021-DEA584?style=flat-square&logo=rust)](https://rust-lang.org)
